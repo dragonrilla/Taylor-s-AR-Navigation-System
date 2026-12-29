@@ -1,0 +1,2 @@
+C:\UnityGame\AR Project\Taylor's Navigation System\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\UnityGame\AR Project\Taylor's Navigation System\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt

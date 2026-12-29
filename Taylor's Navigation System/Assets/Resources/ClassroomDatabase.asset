@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: ClassroomDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::ClassroomDatabase
+  classrooms:
+  - bleIdentifier: D2.01 SB
+    roomName: D2.01
+    mapPosition: {x: -288, y: -144, z: -8.3}
+    mapRotation: {x: 0, y: 0, z: 0}
+  - bleIdentifier: D2.02 SB
+    roomName: D2.02
+    mapPosition: {x: -302, y: -144, z: -7.4}
+    mapRotation: {x: 0, y: 0, z: 0}
+  - bleIdentifier: D2.03 SB
+    roomName: D2.03
+    mapPosition: {x: -320, y: -144, z: 10}
+    mapRotation: {x: 0, y: 0, z: 0}
+  - bleIdentifier: D2.04 SB
+    roomName: D2.04
+    mapPosition: {x: -310, y: -144, z: 9.5}
+    mapRotation: {x: 0, y: 0, z: 0}
+  - bleIdentifier: D2.05 SB
+    roomName: D2.05
+    mapPosition: {x: -294, y: -144, z: 9.5}
+    mapRotation: {x: 0, y: 0, z: 0}
+  - bleIdentifier: LT 26 SB
+    roomName: LT 26
+    mapPosition: {x: -319, y: -144, z: -8.1}
+    mapRotation: {x: 0, y: 0, z: 0}

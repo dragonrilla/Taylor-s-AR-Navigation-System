@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -2067402452, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: VuforiaConfiguration
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.VuforiaConfiguration
+  vuforia:
+    vuforiaLicenseKey: AaB4AAD/////AAABmcWQxyMncETpiyXM6fARULVnpGDkgJNrgLsLVDGY7I3UOBrx8vw7eJHrx0uifarSHhVaS9sCu4vbIHLn0YbB4bZQGvMHYHoWxPJelCmkJsZ8bNeBMFPRyDufCcJ3W+OYXEpKeVzEMShjGvENUdf/RzRybxC4ZXXWE88x5Ap31cVRvnzvM1hushNpqhnIP+3k9N19e6z0h6pwNFyqVbTA8bafTwxFFJRjXugD2YlCrpcnpGNGC0OOTsIT7U50wpsZDeoCTEN4cP7gRO1Q3K0sy6t76bViCPrA2wq/KzOq1WbZdzVHKUsF7JhUgCwXdx1EIo6x2ZiURG0Txfn+gHtKvIvhpWVA7egPwQJNBZ6Sy2M6
+    ufoLicenseKey: QVRFU2NCZi8vLy8vQUFBQUtMc3lqMks3dzBraWwxZGZsd3hhMTgxSGVyL3Z0Vm1rSGFuRFdIWnFxVVRWZWVteVE1dmRsTSs4MWZvaVF5MGxqZW50VGpJak9icitCRWYwTGpnZXVRTC9nUU02em04NXBYQXNzZ0tOQS9nMGFwbGplQ29ldkpKNDBtLzBTcU5lekpYUlI0cm1Kcmk0SlF6bmtMSkpNQ0djWHBwQ3dsdURTL0dTVWdPRE9XNnRhYi91alhsTnpibUpLOE5hL21ORXNYWURmczNtWXdFVnhLQzFBcVJ2V1hNQnhPY05KMW1VdkpmaHZ0dzNpSHdMMFFsQTlha1BLcVdIRThTSWFsbGswb09UZHlLdnR0K3JFZTVOOWxwZjU5eWpJOWtvL0FiZWNjYTBpKzZIMk90VHRDZTM1TlM0STA4eUFtcGoxOWIrZ3hEYk40YnlpVmpZVnc0S1pZNFVER3ozZWlGOUh2V3pocXprRDdmSlZ1b0w=
+    delayedInitialization: 0
+    cameraFocusModeSetting: 2
+    cameraDeviceModeSetting: -1
+    maxSimultaneousImageTargets: 1
+    virtualSceneScaleFactor: 1
+    modelTargetRecoWhileExtendedTracked: 1
+    shareRecordingsInITunes: 0
+    logLevel: 0
+    version: 11.4.4
+    eulaAcceptedVersions: '{"Values":["11.4"]}'
+  database:
+    disableModelExtraction: 0
+  plugins:
+    pluginDirectory: asset://Vuforia
+  shaders:
+    depthMaskShader: {fileID: 4800000, guid: 9894afa5f3a5e4bbca625981beb1b20e, type: 3}
+    outlineShader: {fileID: 4800000, guid: 88d3b6b5cf364476ca39fcec255331b1, type: 3}
+    unlitTransparentShader: {fileID: 10750, guid: 0000000000000000f000000000000000, type: 0}
+  runtimeResources:
+    register: {fileID: 11400000, guid: 41fc44d3a90764cc7b50f1019f2d8310, type: 2}
+  videoBackground:
+    numDivisions: 2
+    videoBackgroundShader: {fileID: 4800000, guid: 144dfca22ac584ade9e538e24a5ddded, type: 3}
+    unlitShader: {fileID: 10752, guid: 0000000000000000f000000000000000, type: 0}
+    videoBackgroundEnabled: 1
+  deviceTracker:
+    autoStartTracker: 1
+    arcoreRequirement: 1
+    autoImportArcore: 1
+    thirdPartyARCoreClientDetected: 1
+  playmode:
+    mRecordingPath: C:/Users/acer/Desktop/Homework/Experiential Design/Week 10/VuforiaSession-20260622-100054.mp4
+    playModeType: 2
+    mSimulatorInputActionAsset: {fileID: -944628639613478452, guid: eae7022f5cfd04e8189b1f372421b225, type: 3}
+  webcam:
+    renderTextureLayer: 30
+  packageInformation:
+    ARFoundationVersion: 

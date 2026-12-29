@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="lt9_nobg" size="1.000000 0.562500" />
+    <ImageTarget name="lt8_nobg" size="1.000000 0.562500" />
+    <ImageTarget name="lt8_full" size="1.000000 0.562500" />
+    <ImageTarget name="lt4_nobg" size="1.000000 1.777778" />
+    <ImageTarget name="lecturetheatre" size="1.000000 1.777778" />
+    <ImageTarget name="potion" size="1.000000 1.367521" />
+  </Tracking>
+</QCARConfig>
